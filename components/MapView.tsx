@@ -58,7 +58,10 @@ export default function MapView() {
 			</div>
 			{bounds && (
 				<MapContainer bounds={bounds} style={{ height: 500, width: '100%' }}>
-					<TileLayer url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png" attribution="&copy; OpenStreetMap" />
+					<TileLayer
+						url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+						attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+					/>
 					{imgUrl && (
 						<ImageOverlay url={imgUrl} bounds={bounds} opacity={opacity} />
 					)}
